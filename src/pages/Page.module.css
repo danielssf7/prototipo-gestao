@@ -1,0 +1,37 @@
+.page {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  color: #333;
+}
+
+.description {
+  color: #555;
+}
+
+.filters {
+  margin: 16px 0;
+}
+
+.filterButton {
+  margin-right: 8px;
+  padding: 8px 12px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  background: #eee;
+  cursor: pointer;
+}
+
+.peopleGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.personCard {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
